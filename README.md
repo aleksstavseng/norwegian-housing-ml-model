@@ -22,7 +22,7 @@ Machine learning based housing valuation model for the Norwegian housing market.
 ## Run
 
 pip install -r requirements.txt
-python main.py
+python3 housing_model.py
 
 ## Notes
 
